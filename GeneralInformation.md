@@ -35,7 +35,7 @@ Use Doxygen to build HTML documentation in the $DINGOO\_SDK/doc directory. See t
 Also see http://wakaba.c3.cx/w/dingoo_coding
 
 ### Issues ###
-The issues tracker is the best place to post bugs or other unusual errors that aren't the result of a failed or incorrect installation (see the [ReadMe.txt](http://code.google.com/p/dingoo-sdk/source/browse/trunk/dingoo_sdk/ReadMe.txt) file). We are also open to feature requests and suggestions as time allows.
+The issues tracker is the best place to post bugs or other unusual errors that aren't the result of a failed or incorrect installation (see the [ReadMe.txt](../blob/master/dingoo_sdk/ReadMe.txt) file). We are also open to feature requests and suggestions as time allows.
 
 ### Chat ###
   * IRC:
