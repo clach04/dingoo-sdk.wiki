@@ -1,4 +1,4 @@
-![http://dingoo-sdk.googlecode.com/svn/wiki/images/dingoo-a320_small.png](http://dingoo-sdk.googlecode.com/svn/wiki/images/dingoo-a320_small.png)
+![images/dingoo-a320_small.png](images/dingoo-a320_small.png)
 
 # Keybindings #
 
