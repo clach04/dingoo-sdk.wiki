@@ -2,7 +2,7 @@
 
 Dingoo\_SDK is meant to serve as a multi-platform SDK for the [Dingoo](http://en.wikipedia.org/wiki/Dingoo) A320's native operating system which is a variant of [µC/OS-II](http://en.wikipedia.org/wiki/MicroC/OS-II) (uCOS II). The SDK can also be used  to build for [Gemei X760+](http://boards.dingoonity.org/dingoo-development/how-to-make-a-gemei-x760-version-of-your-game/) too.
 
-For a list of games and applications built using some variant of the SDK, see the [DevelopedApplications](DevelopedApplications.md) wiki page.
+For a list of games and applications built using some variant of the SDK, see the [DevelopedApplications](DevelopedApplications) wiki page.
 
 ## Requirements ##
 
