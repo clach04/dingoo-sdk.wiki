@@ -25,12 +25,12 @@ Linux mips compiler and dingoo native SDK need ~205Mb of disk space.
 ## Getting Help ##
 
 ### Read Me ###
-The [ReadMe.txt](http://code.google.com/p/dingoo-sdk/source/browse/trunk/dingoo_sdk/ReadMe.txt) file included in the highest level of the $DINGOO\_SDK directory is the first place you should check for help. There are step-by-step installation instructions there for both Windows and Linux/UNIX build environments.
+The [ReadMe.txt](../blob/master/dingoo_sdk/ReadMe.txt) file included in the highest level of the $DINGOO\_SDK directory is the first place you should check for help. There are step-by-step installation instructions there for both Windows and Linux/UNIX build environments.
 ### Wiki ###
 The wiki is currently a work-in-progress and may not contain much helpful information at the moment, but we are actively working on it.
 
 ### Documentation ###
-Use Doxygen to build HTML documentation in the $DINGOO\_SDK/doc directory. See the [ReadMe.txt](http://code.google.com/p/dingoo-sdk/source/browse/trunk/dingoo_sdk/ReadMe.txt) for instructions.
+Use Doxygen to build HTML documentation in the $DINGOO\_SDK/doc directory. See the [ReadMe.txt](../blob/master/dingoo_sdk/ReadMe.txt) for instructions.
 
 Also see http://wakaba.c3.cx/w/dingoo_coding
 
