@@ -37,7 +37,7 @@
 ## Sample code ##
 
   * [VSync on Dingoo A320 demo/sample code](http://franck.charlet.pagesperso-orange.fr/sources.html)
-  * [SDK samples](http://code.google.com/p/dingoo-sdk/source/browse/#svn%2Ftrunk%2Fdingoo_sdk%2Fsamples)
+  * [SDK samples](../tree/master/dingoo_sdk/samples)
 
 
 Know of another game or application? Have a correction that needs to be made? Please [submit an issue ticket](http://code.google.com/p/dingoo-sdk/issues/entry).
