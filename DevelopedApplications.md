@@ -40,4 +40,4 @@
   * [SDK samples](../tree/master/dingoo_sdk/samples)
 
 
-Know of another game or application? Have a correction that needs to be made? Please [submit an issue ticket](http://code.google.com/p/dingoo-sdk/issues/entry).
+Know of another game or application? Have a correction that needs to be made? Please [submit an issue ticket](../issues).
